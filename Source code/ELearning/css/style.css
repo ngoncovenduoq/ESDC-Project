@@ -1,0 +1,308 @@
+/* ============ NAVIGATION ============ */
+.navbar-brand {
+  font-family: "Poppins", sans-serif;
+  font-size: 2em;
+  font-weight: bold;
+  color: #f4b400;
+}
+
+.custom-nav .custom-nav-item a {
+  color: #fff !important;
+  transition: color 0.3s ease;
+}
+
+.custom-nav-item:hover {
+  background-color: #f4b400;
+  border: solid #f4b400 1px;
+  border-radius: 10px;
+  color: #333 !important;
+}
+
+.custom-nav .nav-link:hover {
+  color: #343a40 !important;
+}
+
+.animated-logo {
+  font-family: "Poppins", sans-serif;
+  font-size: 2em;
+  font-weight: bold;
+  background: linear-gradient(
+    45deg,
+    #ffffff 0%,
+    #fffacd 25%,
+    #f4b400 50%,
+    #fffacd 75%,
+    #ffffff 100%
+  );
+  background-size: 200% 200%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: diagonalWave 8s linear infinite;
+  display: inline-block;
+}
+
+@keyframes diagonalWave {
+  0% {
+    background-position: 0% 0%;
+  }
+  100% {
+    background-position: 100% 100%;
+  }
+}
+
+/* ============ BANNER VIDEO ============ */
+.remove-vid-marg {
+  margin: 0;
+  padding: 0;
+}
+
+.vid-parent {
+  position: relative;
+  overflow: hidden;
+}
+
+video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.vid-content {
+  position: absolute;
+  top: 50%;
+  left: 5%;
+  transform: translateY(-50%);
+  z-index: 2;
+  color: #fff;
+  text-align: left;
+  max-width: 700px;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.vid-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.3);
+  z-index: 1;
+}
+
+@media screen and (max-width: 700px) {
+  .vid-parent video,
+  .vid-parent {
+    height: auto;
+  }
+
+  .vid-content {
+    position: relative;
+    top: auto;
+    left: auto;
+    transform: none;
+    padding: 20px;
+    text-align: center;
+    color: #333;
+    background: transparent;
+  }
+
+  .vid-overlay {
+    display: none;
+  }
+}
+
+/* ============ SECTION STYLING ============ */
+.section-light {
+  background-color: #fdf9f3;
+}
+
+.stripe {
+  background-image: linear-gradient(240deg, #f4b400, #e4a500);
+  padding: 3rem;
+  height: 13rem;
+  margin-top: 4rem;
+  transform: rotate(10deg);
+  z-index: -5;
+}
+
+/* ============ CARD + COURSE LAYOUT ============ */
+.card {
+  transition: all 0.3s ease;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+}
+
+.card:hover {
+  background-color: #fdf9f3;
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card-img-top {
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px 10px 0 0;
+}
+
+.card-body {
+  padding: 15px;
+}
+
+.card-text {
+  height: 60px;
+  overflow: hidden;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.card-title {
+  font-weight: 600;
+  color: #333;
+}
+
+/* ============ BUTTONS ============ */
+.btn-primary {
+  background-color: #f4b400;
+  border-color: #f4b400;
+}
+
+.btn-primary:hover {
+  background-color: #e4a500;
+  border-color: #e4a500;
+}
+
+.btn-red {
+  background-color: #ed213a;
+  color: white;
+  border-radius: 0 6px 6px 0;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+  border: none;
+}
+
+.btn-yellow {
+  background-color: #f4b400;
+  color: white;
+  padding: 8px 24px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 500;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* ============ TEXT COLORS ============ */
+.text-warning,
+.text-yellow {
+  color: #f4b400 !important;
+}
+
+/* ============ FOOTER ============ */
+footer {
+  margin-top: 20px;
+  background-color: #fdf9f3;
+  color: #333;
+  padding: 20px;
+}
+
+/* ============ BANNER & SOCIAL ============ */
+.bottom-banner {
+  background-color: #f4b400;
+  color: #fff;
+  padding: 10px;
+}
+
+.bottom-banner:first-child {
+  padding-left: 50px;
+}
+
+a.social-hover:hover {
+  padding: 5px 100px;
+  text-decoration: none;
+  background-color: #f4b400;
+  transform: translateY(-5px);
+  color: white !important;
+}
+
+/* ============ COURSE FILTER PANEL ============ */
+#filterForm {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+#searchInput {
+  border-radius: 25px;
+  padding: 10px 20px;
+  border: 1px solid #ccc;
+  transition: all 0.3s ease;
+}
+
+#searchInput:focus {
+  border-color: #f4b400;
+  box-shadow: 0 0 5px rgba(244, 180, 0, 0.5);
+}
+
+.course-section {
+  min-height: 100vh;
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+/* Styling for the testimonial section */
+.testimonial {
+  background-color: #343a40;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.testimonial .description {
+  font-size: 18px;
+  color:#f4b400;
+  font-style: italic;
+}
+
+.testimonial .pic img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.testimonial-prof {
+  margin-top: 15px;
+  text-align: center;
+}
+
+.testimonial-prof h4 {
+  font-size: 20px;
+  color: #333;
+}
+
+.testimonial-prof small {
+  font-size: 14px;
+  color: #777;
+}
+
+/* Styling for feedback form */
+.form-control {
+  border-radius: 15px;
+  border: 1px solid #ccc;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.btn-warning {
+  background-color: #f4b400;
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-size: 16px;
+}
+
+.btn-warning:hover {
+  background-color: #e69b00;
+}
+

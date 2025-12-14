@@ -1,0 +1,234 @@
+.navbar-brand {
+  font-family: "Ubuntu", sans-serif;
+  font-size: 2em;
+  font-weight: bold;
+  color: #fff;
+}
+.active {
+  background-color: #225470;
+  color: #fff;
+}
+
+.quiz-container {
+  background-color: #f9f9f9;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.quiz-container h5 {
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.form-check {
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  transition: all 0.3s ease-in-out;
+}
+
+.form-check:hover {
+  background-color: #f1f7ff;
+  border-color: #80bdff;
+}
+
+.form-check-input {
+  margin-top: 0.4rem;
+  margin-right: 10px;
+}
+
+.form-check-label {
+  font-size: 1rem;
+  color: #34495e;
+}
+
+.btn-success {
+  font-size: 1.1rem;
+  padding: 10px 30px;
+  border-radius: 8px;
+  background-color: #28a745;
+  border: none;
+  transition: background-color 0.3s ease;
+}
+
+.btn-success:hover {
+  background-color: #218838;
+  cursor: pointer;
+}
+.card {
+  background-color: #fefefe;
+  border: none;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.fs-5 {
+  font-size: 1.25rem;
+}
+
+#sidebar .nav-link {
+  transition: all 0.3s ease;
+  border-radius: 6px;
+}
+#sidebar .nav-link:hover {
+  background-color: #495057;
+  color: #ffd60a !important;
+}
+.animated-logo {
+  font-family: "Poppins", sans-serif;
+  font-size: 2em;
+  font-weight: bold;
+  background: linear-gradient(
+    45deg,
+    #ffffff 0%,
+    #fffacd 25%,
+    #f4b400 50%,
+    #fffacd 75%,
+    #ffffff 100%
+  );
+  background-size: 200% 200%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: diagonalWave 8s linear infinite;
+  display: inline-block;
+}
+
+@keyframes diagonalWave {
+  0% {
+    background-position: 0% 0%;
+  }
+  100% {
+    background-position: 100% 100%;
+  }
+}
+.navbar-custom {
+  background-color: #f4b400;
+  padding: 1rem;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  border-radius: 0 0 15px 15px;
+}
+
+.navbar-custom h3 {
+  font-weight: 600;
+  color: #fff;
+}
+
+.btn-danger {
+  background-color: #d32f2f;
+  border: none;
+}
+
+.sidebar {
+  background-color: #fff;
+  padding: 1rem;
+  border-right: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+.sidebar h5 {
+  font-weight: 600;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+#playlist li {
+  padding: 0.75rem;
+  border-bottom: 1px solid #eee;
+  transition: background 0.2s ease;
+  cursor: pointer;
+}
+
+#playlist li:hover {
+  background-color: #fff8e1;
+  border-radius: 8px;
+}
+
+.complete-lesson {
+  border-radius: 20px;
+  font-size: 0.8rem;
+}
+
+.video-container {
+  padding: 1rem;
+  border-radius: 15px;
+  background-color: #fff;
+  box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+  height: 100vh;
+}
+
+.btn-warning, .btn-info, .btn-success {
+  border-radius: 20px;
+  font-weight: 500;
+}
+
+.container.text-center.mt-4 button,
+.container.text-center.mt-4 a {
+  margin: 0.5rem;
+}
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.sidebar ul {
+  flex-grow: 1;
+  overflow-y: auto;
+}
+
+.quiz-result-card {
+  max-width: 800px;
+  margin: auto;
+  background: white;
+  border: 1px solid #ccc;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  border-radius: 12px;
+  padding: 30px;
+  text-align: center;
+  color: #343a40;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.quiz-result-card h3 {
+  background:  #343a40;
+  color: white;
+  padding: 15px;
+  border-radius: 10px 10px 0 0;
+  margin: -30px -30px 30px -30px;
+  font-size: 24px;
+}
+
+.quiz-result-card p {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.quiz-score {
+  font-size: 28px;
+  color: #e4a500;
+  font-weight: bold;
+}
+
+.back-btn {
+  margin-top: 20px;
+  background-color: #f4b400;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: background 0.3s ease;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.back-btn:hover {
+  background-color: #e4a500;
+  text-decoration: none;
+  color: white;
+}
